@@ -1,0 +1,8 @@
+Parametro,Valor,Tipo
+beta0,1.6840098144285343,Calibrado
+amplitude,0.27363819510512616,Calibrado
+fase,-0.4438444993325267,Calibrado
+sigma,1.4,Fixo
+gamma,1.4,Fixo
+omega,0.009615384615384616,Fixo
+s_frac,0.8,Fixo
