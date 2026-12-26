@@ -87,15 +87,51 @@ associada às previsões.
 
 ## Como executar
 
-O notebook foi desenvolvido no Google Colab.
+### Google Colab
 
-O código, os resultados das execuções e os
-gráficos podem ser consultados em
-[Trabalho_Final_ML_IMProc.ipynb](notebooks/Trabalho_Final_ML_IMProc.ipynb).
+1. Abra o notebook disponível na pasta `notebooks/`
+   através do Google Colab.
+2. Crie uma célula no início do notebook e execute:
 
-Os arquivos com as previsões já calculadas
-estão disponíveis na pasta
-[results/predictions](results/predictions).
+```python
+!git clone https://github.com/milenam7/previsao-dengue-rj.git
+%cd /content/previsao-dengue-rj
+!pip install -r requirements.txt
+```
+
+3. Execute as demais células na ordem apresentada.
+
+### Execução local (Jupyter Notebook)
+
+Baixe o repositório, extraia os arquivos e abra
+um terminal na pasta principal do projeto.
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+Inicie o Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Abra o arquivo `notebooks/Trabalho_Final_ML_IMProc.ipynb`
+e execute as células em ordem.
+
+### Visualização dos resultados
+
+Não é necessário treinar novamente os modelos para
+visualizar os resultados do trabalho.
+
+Os gráficos, métricas e previsões estão disponíveis
+na pasta `results/`, e os modelos treinados estão
+armazenados na pasta `models/`.
+
+Os resultados da execução original também estão
+preservados no notebook.
 
 ## Tecnologias utilizadas
 
